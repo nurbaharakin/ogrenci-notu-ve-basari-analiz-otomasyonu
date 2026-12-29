@@ -126,3 +126,11 @@ namespace OgrenciNotOtomasyonu
                         {
                             kopya[i] = ortalamalar[i];
                         }
+                        Array.Sort(kopya);
+
+                        Console.WriteLine("\n--- ORTALAMA SIRALAMASI (Kucukten Buyuge) ---");
+                        foreach (double o in kopya)
+                        {
+                            Console.WriteLine(Math.Round(o, 2));
+                        }
+                        break;
