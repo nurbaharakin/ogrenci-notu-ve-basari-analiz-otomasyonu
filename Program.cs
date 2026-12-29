@@ -1,0 +1,43 @@
+using System;
+
+namespace OgrenciNotOtomasyonu
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string[] numaralar = new string[30];
+            string[] adSoyadlar = new string[30];
+            double[] vizeler = new double[30];
+            double[] finaller = new double[30];
+            double[] ortalamalar = new double[30];
+            string[] harfNotlari = new string[30];
+            int sayac = 0;
+            bool calisiyor = true;
+
+            while (calisiyor)
+            {
+                Console.Clear();
+                Console.WriteLine("--- OGRENCI NOT VE BASARI ANALIZI ---");
+                Console.WriteLine("1- Ogrenci Notu Ekle");
+                Console.WriteLine("2- Tum Ogrencileri Listele");
+                Console.WriteLine("3- Ogrenci Ara");
+                Console.WriteLine("4- Ortalamalari Sirala");
+                Console.WriteLine("5- Sinif Istatistikleri");
+                Console.WriteLine("0- Cikis");
+                Console.Write("Secim: ");
+
+
+
+                string secim = Console.ReadLine();
+
+                switch (secim)
+                {
+                    case "1":
+                        if (sayac >= 30)
+                        {
+                            Console.WriteLine("Sinif kontenjani doldu.");
+                            break;
+                        }
+
+
