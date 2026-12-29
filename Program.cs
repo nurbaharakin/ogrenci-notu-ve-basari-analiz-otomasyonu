@@ -161,3 +161,20 @@ namespace OgrenciNotOtomasyonu
                         Console.WriteLine("Gecen Sayisi: " + gecenSayisi);
                         Console.WriteLine("Kalan Sayisi: " + kalanSayisi);
                         break;
+                        case "0":
+                        calisiyor = false;
+                        Console.WriteLine("Cikis yapiliyor...");
+                        break;
+
+                    default:
+                        Console.WriteLine("Yanlis secim yaptiniz.");
+                        break;
+                }
+
+                if (calisiyor)
+                {
+                    Console.WriteLine("\nDevam etmek icin bir tusa basin...");
+                    Console.ReadKey();
+                }
+            }
+        }
