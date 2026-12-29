@@ -80,3 +80,17 @@ namespace OgrenciNotOtomasyonu
                         Console.WriteLine("Durum: " + (ort >= 50 ? "Gecti" : "Kaldi"));
                         break;
 
+                    case "2":
+                        Console.WriteLine("\n--- OGRENCI LISTESI ---");
+                        if (sayac == 0)
+                        {
+                            Console.WriteLine("Kayitli ogrenci yok.");
+                        }
+                        else
+                        {
+                            for (int i = 0; i < sayac; i++)
+                            {
+                                Console.WriteLine((i + 1) + ". " + numaralar[i] + " - " + adSoyadlar[i] + " | Vize: " + vizeler[i] + " | Final: " + finaller[i] + " | Ort: " + Math.Round(ortalamalar[i], 2) + " (" + harfNotlari[i] + ")");
+                            }
+                        }
+                        break;
