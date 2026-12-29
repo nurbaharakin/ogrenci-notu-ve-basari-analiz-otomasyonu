@@ -134,3 +134,24 @@ namespace OgrenciNotOtomasyonu
                             Console.WriteLine(Math.Round(o, 2));
                         }
                         break;
+
+                    case "5":
+                        if (sayac == 0)
+                        {
+                            Console.WriteLine("Istatistik icin kayit yok.");
+                            break;
+                        }
+
+                        // recursive metot ile toplam not hesaplama
+                        double toplamNot = ToplamHesapla(ortalamalar, sayac);
+                        double sinifOrt = toplamNot / sayac;
+                        int gecenSayisi = 0;
+                        int kalanSayisi = 0;
+
+                        for (int i = 0; i < sayac; i++)
+                        {
+                            if (ortalamalar[i] >= 50)
+                                gecenSayisi++;
+                            else
+                                kalanSayisi++;
+                        }
