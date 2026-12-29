@@ -94,3 +94,16 @@ namespace OgrenciNotOtomasyonu
                             }
                         }
                         break;
+
+                        Console.Write("Aranacak ad soyad veya numara: ");
+                        string ara = Console.ReadLine().Trim().ToLower();
+                        bool varMi = false;
+
+                        for (int i = 0; i < sayac; i++)
+                        {
+                            if (numaralar[i].ToLower().Contains(ara) || adSoyadlar[i].ToLower().Contains(ara))
+                            {
+                                Console.WriteLine(numaralar[i] + " - " + adSoyadlar[i] + " | Ort: " + Math.Round(ortalamalar[i], 2) + " | Harf: " + harfNotlari[i]);
+                                varMi = true;
+                            }
+                        }
