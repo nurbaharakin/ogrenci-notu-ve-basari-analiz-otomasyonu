@@ -41,3 +41,17 @@ namespace OgrenciNotOtomasyonu
                         }
 
 
+                        Console.Write("Ogrenci No: ");
+                        string ogrNo = Console.ReadLine().Trim();
+
+                        Console.Write("Ad Soyad: ");
+                        string ad = Console.ReadLine().Trim();
+                        double vize = NotAl("Vize Notu (0-100): ");
+                        double final = NotAl("Final Notu (0-100): ");
+
+                        double ort = OrtalamaBul(vize, final);
+                        string harf = "";
+
+
+
+
