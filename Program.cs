@@ -178,3 +178,18 @@ namespace OgrenciNotOtomasyonu
                 }
             }
         }
+
+        // vize %40, final %60 ortalama metodu
+        static double OrtalamaBul(double vize, double final)
+        {
+            return (vize * 0.4) + (final * 0.6);
+        }
+
+        // 0-100 arasi not alma metodu
+        static double NotAl(string yazi)
+        {
+            double notDegeri;
+            bool gecerli = false;
+            do
+
+    
