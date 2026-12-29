@@ -192,4 +192,13 @@ namespace OgrenciNotOtomasyonu
             bool gecerli = false;
             do
 
-    
+    {
+                Console.Write(yazi);
+                if (double.TryParse(Console.ReadLine(), out notDegeri) && notDegeri >= 0 && notDegeri <= 100)
+                    gecerli = true;
+                else
+                    Console.WriteLine("0 ile 100 arasi gecerli bir not girin.");
+            } while (!gecerli);
+
+            return notDegeri;
+        }
