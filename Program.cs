@@ -53,5 +53,18 @@ namespace OgrenciNotOtomasyonu
                         string harf = "";
 
 
+                        if (ort >= 90)
+                            harf = "AA";
+                        else if (ort >= 80)
+                            harf = "BA";
+                        else if (ort >= 70)
+                            harf = "BB";
+                        else if (ort >= 60)
+                            harf = "CB";
+                        else if (ort >= 50)
+                            harf = "CC";
+                        else
+                            harf = "FF";
+
 
 
