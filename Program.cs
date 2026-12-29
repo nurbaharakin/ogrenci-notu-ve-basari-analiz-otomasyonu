@@ -107,3 +107,22 @@ namespace OgrenciNotOtomasyonu
                                 varMi = true;
                             }
                         }
+
+                        if (!varMi)
+                        {
+                            Console.WriteLine("Ogrenci bulunamadi.");
+                        }
+                        break;
+
+                    case "4":
+                        if (sayac == 0)
+                        {
+                            Console.WriteLine("Siralanacak kayit yok.");
+                            break;
+                        }
+
+                        double[] kopya = new double[sayac];
+                        for (int i = 0; i < sayac; i++)
+                        {
+                            kopya[i] = ortalamalar[i];
+                        }
