@@ -155,3 +155,9 @@ namespace OgrenciNotOtomasyonu
                             else
                                 kalanSayisi++;
                         }
+                        Console.WriteLine("\n--- SINIF ISTATISTIKLERI ---");
+                        Console.WriteLine("Toplam Ogrenci: " + sayac);
+                        Console.WriteLine("Sinif Ortalamasi: " + Math.Round(sinifOrt, 2));
+                        Console.WriteLine("Gecen Sayisi: " + gecenSayisi);
+                        Console.WriteLine("Kalan Sayisi: " + kalanSayisi);
+                        break;
