@@ -202,3 +202,13 @@ namespace OgrenciNotOtomasyonu
 
             return notDegeri;
         }
+
+        // Recursive (özyinelemeli) toplam not hesaplama metodu
+        static double ToplamHesapla(double[] dizi, int elemanSayisi)
+        {
+            if (elemanSayisi <= 0)
+                return 0;
+            return dizi[elemanSayisi - 1] + ToplamHesapla(dizi, elemanSayisi - 1);
+        }
+    }
+}
