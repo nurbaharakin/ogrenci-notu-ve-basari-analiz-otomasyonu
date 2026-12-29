@@ -66,5 +66,17 @@ namespace OgrenciNotOtomasyonu
                         else
                             harf = "FF";
 
+                        numaralar[sayac] = ogrNo;
+                        adSoyadlar[sayac] = ad;
+                        vizeler[sayac] = vize;
+                        finaller[sayac] = final;
+                        ortalamalar[sayac] = ort;
+                        harfNotlari[sayac] = harf;
+                        sayac++;
 
+                        Console.WriteLine("\nOgrenci kaydedildi.");
+                        Console.WriteLine("Ortalama: " + Math.Round(ort, 2));
+                        Console.WriteLine("Harf Notu: " + harf);
+                        Console.WriteLine("Durum: " + (ort >= 50 ? "Gecti" : "Kaldi"));
+                        break;
 
