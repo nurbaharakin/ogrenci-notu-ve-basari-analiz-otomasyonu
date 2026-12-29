@@ -1,0 +1,1 @@
+# ogrenci-notu-ve-basari-analiz-otomasyonu
