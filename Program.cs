@@ -95,6 +95,7 @@ namespace OgrenciNotOtomasyonu
                         }
                         break;
 
+                    case "3":
                         Console.Write("Aranacak ad soyad veya numara: ");
                         string ara = Console.ReadLine().Trim().ToLower();
                         bool varMi = false;
@@ -113,6 +114,7 @@ namespace OgrenciNotOtomasyonu
                             Console.WriteLine("Ogrenci bulunamadi.");
                         }
                         break;
+                        
 
                     case "4":
                         if (sayac == 0)
